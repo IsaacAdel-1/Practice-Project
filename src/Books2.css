@@ -1,0 +1,97 @@
+/* Books.css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    z-index: 10;
+}
+
+.ulStyle {
+    background: #3068d3 ; /* تأكد من اللون ده لو قصدك أزرق، الصورة كانت موف */
+    color: rgb(0, 0, 0);
+}
+.BooksContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 50px;
+    z-index: 10;
+}
+.book-card{
+    z-index: 10;
+    padding: 0;
+}
+/* ** هذه هي القاعدة الرئيسية التي يجب أن تحدد الظهور ** */
+.book-card .card-body{
+    visibility: visible ;
+    opacity: 1 ;
+    transition: opacity 0.3s ease, visibility 0.3s ease; /* أضف transition لتحسين الحركة */
+}
+.card .list-group{
+    display: flex;
+    align-items: center;
+}
+.card .list-group li{
+    list-style: none ;
+    margin: 10px 0;
+    width: 170px;
+    text-align: left;
+}
+.card img{
+    height: 350px;
+    width: 100%;
+    border-bottom: #854dee;
+}
+/* ** هذا الكلاس قد لا يكون ضروريا الآن ** */
+/* .visibile-opacity {
+    visibility: visible !important;
+    opacity: 1 !important;
+} */
+.card-title p {
+    font-size: 20px;
+    padding: 3px;
+    margin: 15px;
+    border-radius: 17px;
+    background-color: rgba(145, 101, 226, 0.4);
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+}
+.links .card-link{
+    text-decoration: none;
+    color: #854dee;
+}
+
+/* ** إصلاح الـ @media Queries ** */
+
+/* الشاشات المتوسطة: من 600px حتى 900px */
+@media (min-width: 600px) and (max-width: 900px) {
+    .BooksContainer {
+        /* لو كنت عايز grid هنا، شيل الكومنت */
+        /* grid-template-columns: repeat(2, 1fr); */
+    }
+    .card { /* دي هتنطبق على .card مش .book-card بس عشان الاسم في الـ JSX هو "card book-card" */
+        width: 17rem;
+        height: 36rem;
+        padding: 0;
+    }
+}
+
+/* الشاشات الأكبر: من 901px حتى 1070px */
+@media (min-width: 901px) and (max-width: 1070px) { /* ✅ أضف 'px' هنا */
+    .card {
+        width: 10rem;
+    }
+}
+
+/* ممكن تضيف @media للشاشات الأصغر لو عايز */
+/* @media (max-width: 599px) {
+    .card {
+        width: 100%; // أو أي عرض مناسب للشاشات الصغيرة جداً
+    }
+} */

@@ -1,0 +1,101 @@
+.videoContainer{
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    
+}
+.videoContainer video{
+
+    width: 100%;
+
+}
+.videoControlNav{
+    /* position: absolute; */
+    /* bottom: 0; */
+    height: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 30px;
+    background-color: transparent;
+    border: #000000 1px solid;
+}
+.videoSection{
+    margin:100px 0px;
+   
+}
+.trans{
+    background-color: transparent;
+    
+    border: none;
+    padding: 3px;
+}
+.minusTen{
+    margin-right: 18px;
+}
+.tenSeconds{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.playerControls{
+    display: flex;
+    
+    width: 8rem;
+    justify-content: space-between;
+}
+.duration{
+    
+    font-size: 1.18rem;
+}
+.speedList{
+    list-style: none;
+ 
+    display: none;
+    background-color: rgba(255, 255, 255, .4);
+    position: absolute;
+    bottom: 35px;
+    width: 150px;
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+.speedList li {
+    cursor: pointer;
+}
+.screen{
+
+    font-size: 1.1rem;
+
+}
+.controlSpeeds{
+    position: relative;
+    /* background-color: #fff; */
+    height: fit-content;
+    
+    
+    display: flex;
+}
+.speedButton{
+    width: 150px;
+    height: 30px;
+    padding: 2px;
+    font-weight: 400;
+    background: transparent;
+    border: none;
+
+    text-align: left;
+}
+.Active{
+    display: block;
+}
+.speedRange{
+    background: transparent;
+    /* background-color: red; */
+}
+.expand{
+   
+    cursor: pointer;
+}

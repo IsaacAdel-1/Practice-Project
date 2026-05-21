@@ -1,0 +1,43 @@
+*{
+    margin : 0; 
+    padding:0;
+}
+
+pre{
+    background-color: #f0f0f0;
+    height :600px;
+
+}
+
+.Cards{
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    width :100% ;
+    gap:20px;
+  
+}
+.Cards .card{
+    width: 30% !important;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+
+.Cards .card .card-body a{
+    color: #fe804e;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+.Cards .card .card-title {
+    display: flex;
+    justify-content: space-between;
+    color: #fe804e;
+    text-align: left;
+    font-weight: 700;
+  
+}
+.Cards .card .card-title span{
+    margin-right: 10px;
+    
+}

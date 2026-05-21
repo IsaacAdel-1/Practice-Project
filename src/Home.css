@@ -1,0 +1,321 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.picture {
+  background-attachment: fixed;
+  background-image: url(../images/pexels-emrecan-2079438.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 110vh;
+  z-index: 0;
+  position: relative;
+}
+
+.surface {
+  width: 100%;
+  height: 100%;
+  z-index: 12;
+
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  
+}
+.surfaceContent {
+  
+  width: 50%;
+  height: 50%;
+  /* display: none; */
+  /* visibility: hidden; */
+  opacity: 0;
+  transform: translateX(100%);
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+.activeCard {
+  display: flex;
+  flex-direction: column; 
+  justify-content: flex-end;
+  margin-left: 7%;
+  /* padding-left: 70px; */
+  text-align: left;
+ 
+  /* visibility: visible; */
+  opacity: 1;
+  transform: translateX(0);
+}
+.moveRight {
+  transform: translateX(100%);
+  opacity: 0;
+}
+.buttons {
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  
+  transform: translateX(50%);
+ 
+}
+.buttons button {
+  border: 2px solid #000000;
+  background-color: rgba(255, 255, 255, 0.3);
+  font-weight: 800;
+  font-size: 27px;
+  color: rgb(0, 0, 0);
+}
+.surface .surfaceContent h2 {
+  color: #ffb300;
+
+  font-size: 70px;
+  font-weight: 700;
+}
+.surface .surfaceContent h2:first-child {
+  color: #000000;
+  font-size: 50px;
+  font-weight: 700;
+}
+.surface .surfaceContent p {
+  color: #000000;
+  font-size: 24px;
+  font-weight: 700;
+  width: 80%;
+  margin-top: 20px;
+}
+
+.ForReadMore {
+  display: none;
+}
+.active {
+  display: block;
+}
+h2 {
+  color: #f76d37;
+}
+.ReadMoreButton {
+  background-color: #f76d37;
+  background-color: #050505;
+  color: #fff;
+}
+.About {
+  width: 100%;
+
+  padding: 80px 25px;
+}
+.aboutUs {
+  /* background-color: #f2c6b5; */
+  width: 50%;
+  padding-top: 150px;
+  height: calc(max-content + 450px);
+  text-align: left;
+  padding-left: 50px;
+}
+.aboutUs p {
+  width: 84%;
+}
+.picture2 {
+  width: 50%;
+}
+.picture2 img {
+  width: 80%;
+  height: 520px;
+}
+.NonActiveCard {
+  display: none;
+}
+.Featered {
+  margin-top: 60px;
+}
+.Featered .FeatImage {
+  width: 30%;
+}
+.FeatText {
+  width: 30%;
+  text-align: left;
+}
+.card2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 50px;
+  /* border: 2px solid #c7c4c4; */
+  padding: 20px;
+  width: 20%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.card2 ul li {
+  margin-bottom: 30px;
+  margin-top: 30px;
+  height: 50px;
+}
+.card2 ul li .image {
+  height: 100%;
+  background-color: #fff;
+}
+.card2 ul li .feature {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+.card2 ul li .feature h5 {
+  font-size: 15px;
+  color: #c7c4c4;
+}
+.card2 ul li .feature p {
+  font-size: 22px;
+  font-weight: 600;
+}
+.card{
+  padding: 20px;
+}
+.FeatText h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f76d37;
+  border-left: 2px solid #f76d37;
+  padding-left: 7px;
+}
+
+.FeatText h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #000000;
+  margin-top: 20px;
+}
+.video-view {
+  width: 100%;
+  height: 700px;
+
+  position: relative;
+
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.video-view .background {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+
+  z-index: -1;
+}
+.video-view .background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  filter: blur(5px);
+}
+
+.video-view video {
+  width: 65%;
+  height: 60%;
+  z-index: 1;
+  object-fit: cover;
+  position: absolute;
+  top: 60%;
+}
+.video-view .text {
+  margin-top: 100px;
+}
+
+.video-heading {
+  border-left: #f76d37 3px solid;
+  color: #f5642b;
+
+  padding: 5px 10px;
+  display: inline-block;
+  font-size: 18px;
+
+  font-weight: bolder;
+
+  font-family: inherit;
+}
+.achieves {
+  margin-top: 300px;
+  gap: 170px;
+}
+.achieve {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  background-color: #ffeee9;
+  width: 260px;
+  padding: 18px;
+  border-radius: 10px;
+  position: relative;
+}
+.achieve h2 {
+  font-size: 50px;
+  font-weight: 700;
+}
+.achieve h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  text-align: left;
+}
+.achieve::after {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #f76d37;
+  top: -20px;
+  right: -20px;
+ 
+}
+.cards{
+    margin-top: 200px;
+}
+.label h2{
+    color: #050505;
+}
+.label p{
+    font-size: 25px;
+    font-weight: 700;
+    color: #f76d37;
+    
+}
+.details{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.visitButton button{
+    background-color: #f87b49;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 7px 100px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+}
+.visitButton button:hover{
+    background-color: #f76d37;
+    transition: 0.3s;
+}
+.cardContent .address{
+    text-align: left;
+  
+}
+@media (max-width: 768px) {
+  .surfaceContent p {
+    display: none;
+  }
+  
+}

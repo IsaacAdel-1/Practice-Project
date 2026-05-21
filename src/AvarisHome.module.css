@@ -1,0 +1,74 @@
+.mainPart{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left:175px ;
+    background-color: #111a2d;
+}
+
+.avarisHead{
+    display: flex;
+    flex-direction: column;
+    
+    padding: 20px;
+    
+    
+    text-align: start;
+}
+.headLabel{
+   color: #fff;
+   margin: 50px 0;
+   font-size: 50px;
+   width: 60%;
+}
+.headLabel .vision{
+    background:  linear-gradient(90deg, #4A2ADF, #20B2AA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.headParag{
+    color: #fff;
+    font-size: 25px;
+    width: 40%;
+    margin-bottom: 50px;
+}
+
+.twoButtons{
+    display: flex;
+ 
+    width: fit-content;
+    
+    justify-content: space-between;
+    border: none;
+}
+.twoButtons .viewWork{
+    background-color: rgba(79, 70, 229, 1);
+    padding: 12px 25px;
+    border-radius: 8px;
+    width: 180px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-right: 50px;
+    transition: all 0.3s ease;
+}
+.twoButtons .viewWork:hover{
+    background-color: #4942d4;
+    
+}
+.twoButtons .getInTouch{
+    background-color: rgb(31 ,41 ,55 );
+    padding: 12px;
+    width: 160px;
+    border-radius: 12px;
+    border: solid #fff 1px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.1rem;
+}
+.twoButtons .getInTouch:hover{
+    background-color: #2d3545;
+}
+
+
